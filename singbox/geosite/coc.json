@@ -2,24 +2,13 @@
   "version": 1,
   "rules": [
     {
-      "type": "logical",
-      "mode": "or",
-      "rules": [
-        {
-          "domain_suffix": [
-            "supercell.com",
-            "clashofclans.com",
-            "appsflyersdk.com",
-            "ingest.sentry.io",
-            "usercentrics.eu",
-            "recaptcha.net"
-          ]
-        },
-        {
-          "port": [
-            9339
-          ]
-        }
+      "domain_suffix": [
+        "supercell.com",
+        "clashofclans.com",
+        "appsflyersdk.com",
+        "ingest.sentry.io",
+        "usercentrics.eu",
+        "recaptcha.net"
       ]
     }
   ]
