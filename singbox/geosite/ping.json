@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "www.gstatic.com",
+        "www.msftconnecttest.com",
+        "cp.cloudflare.com",
+        "checkip.amazonaws.com",
+        "connectivity-check.ubuntu.com",
+        "detectportal.firefox.com"
+      ]
+    }
+  ]
+}
