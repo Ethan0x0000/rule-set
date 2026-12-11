@@ -9,6 +9,9 @@
         "ingest.sentry.io",
         "usercentrics.eu",
         "recaptcha.net"
+      ],
+      "domain": [
+        "supercell.zendesk.com"
       ]
     }
   ]
